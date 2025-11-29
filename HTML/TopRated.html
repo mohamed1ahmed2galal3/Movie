@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie APP</title>
+        <link rel="shortcut icon" href="Images/logo (1).png" type="image/x-icon">
+
+    <link rel="stylesheet" href="../CSS/all.min.css">
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <div class="side-navbar min-vh-100 start-0 d-flex position-fixed top-0 close">
+        <div class="nav-tab  d-flex flex-column justify-content-between min-vh-100 p-4 ">
+            <div class="links">
+                <ul class="list-unstyled overflow-hidden">
+                    <li class="py-2 position-relative cursor-pointer"><a href="../HTML/NowPlaying.html">Now Playing</a></li>
+                    <li class="py-2 position-relative cursor-pointer"><a href="../HTML/Popular.html">Popular</a></li>
+                    <li class="py-2 position-relative cursor-pointer"><a href="../HTML/TopRated.html">Top Rated</a></li>
+                    <li class="py-2 position-relative cursor-pointer"><a href="../HTML/Trending.html">Trending</a></li>
+                    <li class="py-2 position-relative cursor-pointer"><a href="../HTML/Upcoming.html">Upcoming</a></li>
+                    <li class="py-2 position-relative cursor-pointer"><a href="#Contact">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="nav-footer">
+                <div class="icons">
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-twitter"></i>
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+                <div class="footer">
+                    <p>
+                        Copyright Â© 2019 All Rights 
+                        <br>
+                        Reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="strip bg-white d-flex flex-column justify-content-between py-4 text-center px-2 bg-white text-black" >
+            <img class="logo" src="../Images/logo (1).png" alt="">
+            <i id="toggleIcon" class="fa-solid fa-bars fa-2xl mx-auto"></i>
+            <!-- <i class="fa-solid fa-bars fa-2xl mx-auto d-none"></i> -->
+            <div class="d-flex flex-column mx-auto">
+                <i class="fa-solid fa-globe mb-2"></i>
+                <i class="fa-solid fa-share-nodes"></i>
+            </div>
+        </div>
+    </div>
+    
+    <section id="hero" class="container  py-5">
+        <input id="search" type="search" placeholder="Search" class="form-control w-50 mx-auto bg-transparent rounded-pill text-white shadow-none border-2 border-white px-3">
+            <div class="row topRated-container g-4 mt-3 text-white px-4">
+                
+            </div>
+            <div class=" row g-4 mt-3 text-white px-4 searchMoviesContainer">
+            </div>
+            <div class="spinner">
+                <div class="loader vh-100 d-flex justify-content-center align-items-center">
+                    <i class="fa-solid fa-spinner fa-spin fa-4xl text-white"></i>
+                </div>
+            </div>
+    </section>
+
+
+    <section id="contact" class="container text-white py-5">
+        <h2>Contact US</h2>
+        <form>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="search-box d-flex mt-4 mb-2">
+                        <input type="text" class="form-control me-2 input-box text-center" placeholder="Enter Your Name" id="nameInput">
+                        <div class="alert  w-100 mt-2 d-none">Special Characters And Numbers Not Allowed</div>
+                    </div> 
+                </div>
+                <div class="col-md-6">
+                    <div class="search-box d-flex mt-4 mb-2">
+                        <input type="text" class="form-control me-2 input-box text-center" placeholder="Enter Your Email" id="emailInput">
+                        <div class="alert  w-100 mt-2 d-none">Email not valid *exemple@yyy.zzz</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="search-box d-flex my-2">
+                        <input type="text" class="form-control me-2 input-box text-center" placeholder="Enter Your Phone" id="phoneInput">
+                        <div class="alert  w-100 mt-2 d-none">Enter Valid Phone Number</div>
+                    </div> 
+                </div>
+                <div class="col-md-6">
+                    <div class="search-box d-flex my-2">
+                        <input type="text" class="form-control me-2 input-box text-center" placeholder="Enter Your Age" id="ageInput">
+                        <div class="alert  w-100 mt-2 d-none">Enter Valid Age</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="search-box d-flex my-2">
+                        <input type="password" class="form-control me-2 input-box text-center" placeholder="Enter Your Password" id="passwordInput">
+                        <div class="alert  w-100 mt-2 d-none">
+                            Enter valid password *Minimum eight characters, at least one letter and one number:*
+                        </div>
+                    </div> 
+                </div>
+                <div class="col-md-6">
+                    <div class="search-box d-flex my-2">
+                        <input type="password" class="form-control me-2 input-box text-center" placeholder="ReEnter Password" id="rePasswordInput">
+                        <div class="alert  w-100 mt-2 d-none">Enter Valid password</div>
+                    </div>
+                </div>
+            </div>
+            <button type="submit" class="sub-btn">submit</button>
+        </form>
+    </section>
+    
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <script src="../JS/main.js"></script>
+</body>
+</html>

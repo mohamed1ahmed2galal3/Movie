@@ -1,0 +1,232 @@
+body{
+    background-color: #0D0D0D;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.fa-4xl{
+    font-size: 60px;
+}
+.close{
+    transform: translateX(-258px);
+}
+.open{
+    transform: translateX(0);
+}
+.nav-tab{
+    background-color: #0D0D0D;
+    color: white;
+    animation: animation 0.7s 1;
+}
+.side-navbar{
+    transition: all 0.4s ease-in-out;
+    position: relative;
+    z-index: 999999;
+    /* animation: animation 0.4s ; */
+}
+.strip{
+    animation: animation 0.7s 1;
+}
+.strip i{
+    cursor: pointer;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.nav-footer .icons i{
+    cursor: pointer;
+}
+.links li {
+    position: relative;
+    top: 300px;
+    opacity: 0;
+}
+@keyframes animation {
+    0%{
+        transform: translateX(100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+/* home page */
+
+.success{
+    border: 2px solid green;
+}
+.form-control::placeholder{
+    color: rgba(255, 255, 255, 0.252);
+}
+.item{
+    cursor: pointer;
+    overflow: hidden;
+}
+.item-img{
+    margin: 10px 0;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    overflow: hidden;
+}
+.item-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.5s ;
+    overflow: hidden;
+}
+
+.layer{
+    padding: 10px;
+    padding-top: 20px;
+    position: absolute; 
+    top: -10px;
+    left: 0;
+    right: 0;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.327);
+    color: black;
+    opacity: 0;
+    transition: all 0.4s ease-in-out;
+}
+
+.rating-circle {
+    border-color: rgb(32, 190, 7);
+    border: 2px solid rgb(32, 190, 7);
+    font-weight: bold;
+    font-size: 20px;
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.layer h1{
+    transform: translateY(-40px);
+    transition: all 1s;
+}
+.layer .stars{
+    transform: translateY(30px);
+    transition: all 0.5s;
+}
+.layer p{
+    transform: rotateX(30deg); 
+    transition: all 0.5s;
+}
+.layer h6{
+    transform: translateY(30px);
+    transition: all 0.5s;
+}
+
+.item-img:hover .layer{
+    opacity: 1;
+}
+.item-img:hover .layer p{
+    transform: rotateX(0);
+}
+.item-img:hover .layer h1 {
+    transform: translateY(0);
+}
+.item-img:hover .layer .stars{
+    transform: translateY(0);
+}
+.item-img:hover .layer h6{
+    transform: translateY(0);
+}
+.item-img:hover img{
+    transform: rotate(2deg) scale(1.2);
+}
+.spinner {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #0D0D0D;
+    display: none;           /* علشان يبقى مخفي في البداية */
+    z-index: 999999;         /* فوق كل حاجة */
+}
+
+.spinner .loader {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Search Style */
+.input-box {
+    background-color: #0D0D0D;
+}
+
+.input-box input {
+    color: white !important;
+}
+.input-box.form-control {
+    border: none;
+    border-bottom: 1px solid white;
+    border-radius: 0;
+    box-shadow: none;
+    background-color: transparent;
+}
+
+.input-box.form-control::placeholder {
+    color: rgba(255, 255, 255 , 0.5);
+    font-size: 20px;
+}
+.input-box.form-control:focus{
+    color: rgba(255, 255, 255, 0.8);
+    background-color: #0D0D0D;
+    box-shadow: none;
+    background-color: transparent;
+    border-color: white;
+}
+.sub-btn{
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+    transition: all 0.5s;
+}
+.sub-btn:hover{
+    background-color: white;
+    color: black;
+}
+.search-box{
+    position: relative;
+}
+.alert {
+    font-size: 0.9rem;
+    margin-top: 5px;
+    display: none;
+    padding: 0; 
+    border-top: red 2px solid ;
+    color: red;
+    border-radius: 0;
+    position: absolute;
+    bottom: -38px;
+    left: -5px;
+}
+.alert.show {
+    display: block;
+}
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(5px); }
+    50% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+    100% { transform: translateX(0); }
+}
+
+.shake {
+    animation: shake 0.5s;
+}
